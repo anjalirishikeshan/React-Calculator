@@ -27,7 +27,7 @@ function Calculators() {
         res = a * b;
         break;
       case "/":
-        res =a / b ; "Cannot divide by 0";
+        res =a / b ; 
         break;
       default:
         res = "";
