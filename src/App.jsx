@@ -9,8 +9,8 @@ function App() {
     <>
     
     <Routes>
-      <Route path='/calculator' element={<Calculators/>}/>
-      
+      <Route path='/' element={<Calculators/>}/>
+
     </Routes>
 
 
